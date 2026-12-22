@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Urvashi Shekhawat | Data and AI portfolio</title>
+<meta name="description" content="Urvashi Shekhawat, Data Analytics and AI undergraduate in Jaipur.">
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--pink:#ff2e93;--blush:#ffd1e8;--plum:#3b0426;--lime:#e6ff5c;--white:#fff7fb}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:17px/1.6 'Space Grotesk',sans-serif;background:var(--blush);color:var(--plum);overflow-x:hidden}
+h1,h2,h3{font-family:'Bagel Fat One',cursive;font-weight:400;line-height:1.05}
+a{color:inherit}a:focus-visible,input:focus-visible{outline:4px solid var(--lime);outline-offset:3px}
+nav{position:absolute;z-index:2;width:100%;display:flex;gap:20px;justify-content:flex-end;padding:20px 5vw;color:var(--white);font-weight:700}
+.hero{position:relative;background:var(--pink);min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding:64px 5vw 40px;color:var(--white)}
+canvas{display:block;flex:1 1 0;width:100%;min-height:240px;touch-action:pan-y}
+.hero>div{position:relative;pointer-events:none}
+.hero a,.hero button{pointer-events:auto}
+.hero button{font:700 17px 'Space Grotesk',sans-serif;cursor:pointer}
+h1{font-size:clamp(1.8rem,4vw,3rem);margin-bottom:8px}
+.hero p{max-width:34em;font-weight:500}
+.btn{display:inline-block;background:var(--lime);color:var(--plum);border:3px solid var(--plum);border-radius:99px;padding:10px 22px;margin:18px 10px 0 0;font-weight:700;text-decoration:none;box-shadow:4px 4px 0 var(--plum)}
+.btn:hover{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--plum)}
+.tape{background:var(--plum);color:var(--lime);white-space:nowrap;overflow:hidden;padding:12px 0;transform:rotate(-2deg) scale(1.04);font:1.5rem 'Bagel Fat One'}
+.tape span{display:inline-block;animation:run 22s linear infinite}
+@keyframes run{to{transform:translateX(-50%)}}
+section{padding:90px 5vw 20px;max-width:1150px;margin:auto}
+h2{font-size:clamp(2.4rem,7vw,5rem);color:var(--pink);text-shadow:4px 4px 0 var(--plum);margin-bottom:34px}
+.about{font-size:1.35rem;max-width:36em}
+.lab{background:var(--white);border:3px solid var(--plum);border-radius:30px;padding:28px;box-shadow:10px 10px 0 var(--pink)}
+input[type=range]{width:100%;accent-color:var(--pink);margin:14px 0}
+#sample{min-height:3.5em;line-height:1.4}
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:34px}
+article{border:3px solid var(--plum);padding:30px;border-radius:40px 8px;background:var(--white);box-shadow:10px 10px 0 var(--plum);transition:transform .15s}
+article:nth-child(2),article:nth-child(3){background:var(--pink);color:var(--white)}
+article h3{font-size:1.9rem;margin-bottom:12px}
+article small{display:block;margin-top:14px;font-weight:700}
+.skills{display:flex;flex-wrap:wrap;gap:12px}
+.skills span{border:3px solid var(--plum);border-radius:99px;padding:8px 20px;background:var(--white);font-weight:700;cursor:default;transition:transform .2s}
+.skills span:nth-child(3n){background:var(--lime)}
+.skills span:nth-child(3n+1){background:var(--pink);color:var(--white)}
+.skills span:hover{transform:rotate(-8deg) scale(1.15)}
+.row{border-top:3px dashed var(--pink);padding:22px 0}
+.row h3{font-size:1.5rem}
+.wins{display:flex;flex-wrap:wrap;gap:30px;justify-content:center}
+.medal{width:210px;height:210px;border-radius:50%;border:8px dotted var(--pink);background:var(--plum);color:var(--white);display:grid;place-content:center;text-align:center;padding:16px;transition:transform .5s}
+.medal b{font:3.4rem 'Bagel Fat One';color:var(--lime)}
+.medal:hover{transform:rotate(360deg)}
+footer{background:var(--plum);color:var(--white);text-align:center;padding:80px 5vw;margin-top:100px}
+footer h2{text-shadow:none}
+.boxes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px}
+.box{background:var(--white);border:3px solid var(--plum);border-radius:28px;padding:22px;box-shadow:7px 7px 0 var(--pink)}
+.box h3{font-size:1.4rem;margin-bottom:14px}
+form{max-width:560px;margin:0 auto 24px;text-align:left}
+label{display:block;font-weight:700}
+form input,textarea{display:block;width:100%;margin:6px 0 16px;padding:12px 16px;font:16px 'Space Grotesk',sans-serif;border:3px solid var(--pink);border-radius:16px;background:var(--white);color:var(--plum)}
+textarea{resize:vertical}textarea:focus-visible,button:focus-visible{outline:4px solid var(--lime)}
+button.btn{font:700 17px 'Space Grotesk',sans-serif;cursor:pointer;width:100%;margin:0}
+form input[hidden]{display:none}
+#st{margin-top:12px;text-align:center}
+#pad{position:static;display:block;width:100%;height:auto;min-height:0;margin:16px 0;background:var(--plum);border-radius:20px;touch-action:pan-y;cursor:crosshair}
+.bit{position:fixed;z-index:9;pointer-events:none;color:var(--pink);text-shadow:0 0 3px #fff}
+.medal{cursor:pointer}
+@media(max-width:600px){
+nav{justify-content:center}
+section{padding:60px 6vw 10px}
+.about{font-size:1.15rem}
+article,.lab{padding:22px}
+.skills span{padding:6px 14px;font-size:.95rem}
+.medal{width:180px;height:180px}
+footer{padding:60px 6vw;margin-top:60px}
+footer>.btn{display:block;margin:14px 0 0}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+/* readability */
+:root{--pink:#c90f68;--blush:#ffe8f3}
+body{font-size:18px;line-height:1.7}
+h2{font-size:clamp(2.1rem,5vw,3.6rem);text-shadow:none;margin-bottom:26px}
+h3,.box h3,.row h3,article h3{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:1.35rem;line-height:1.35;margin-bottom:10px}
+article,article:nth-child(2),article:nth-child(3){background:var(--white);color:var(--plum);border-radius:24px;box-shadow:6px 6px 0 var(--pink)}
+article small{font-size:.95rem;color:var(--pink)}
+p{max-width:65ch}
+small{font-size:.9rem}
+.about{font-size:1.25rem}
+.row{background:var(--white);border:0;border-left:8px solid var(--pink);border-radius:14px;padding:20px 24px;margin-bottom:18px}
+.tape{font-size:1.25rem}
+.wins+p,footer p{margin-inline:auto}
+@media(max-width:600px){body{font-size:17px}}
+#chaos{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:10;margin:0;font:700 15px 'Space Grotesk',sans-serif;cursor:pointer}
+.party .skills span,.party .medal{animation:jelly .6s ease-in-out infinite alternate}
+.party article,.party .row,.party .lab,.party .box{animation:sway 1.2s ease-in-out infinite alternate}
+.party h2{animation:hue 4s linear infinite}
+.party .tape span{animation-duration:5s}
+@keyframes jelly{to{transform:translateY(-14px) rotate(12deg) scale(1.1)}}
+@keyframes sway{from{transform:rotate(-2deg)}to{transform:rotate(2deg)}}
+@keyframes hue{to{filter:hue-rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){#chaos{display:none}}
+.now{display:inline-block;margin-top:20px;padding:10px 18px;background:var(--white);border:2px solid var(--plum);border-radius:16px;box-shadow:4px 4px 0 var(--pink);font-size:1rem;font-weight:700}
+</style>
+</head>
+<body>
+<nav><a href="#work">Projects</a><a href="#skills">Skills</a><a href="#hello">Contact</a></nav>
+<header class="hero">
+<canvas id="c" aria-hidden="true"></canvas>
+<div>
+<h1>Urvashi Shekhawat turns messy data into things that work.</h1>
+<p>Data Analytics and AI undergraduate in Jaipur. Poke the dots: they’re my name, and they always find their way back.</p>
+<a class="btn" href="#work">See my projects</a><a class="btn" href="https://github.com/urvashishekhawat4">Visit my GitHub</a><button class="btn" id="morph">Shape-shift the dots</button>
+</div>
+</header>
+<div class="tape" aria-hidden="true"><span>3× hackathon award winner ✿ Google Gemini Campus Ambassador ✿ CGPA 9.29 ✿ 3× hackathon award winner ✿ Google Gemini Campus Ambassador ✿ CGPA 9.29 ✿ </span></div>
+
+<section>
+<h2>Hi, I’m Urvashi</h2>
+<p class="about">I work on data cleaning, exploratory analysis, time-series forecasting and deep learning in Python. I learn quickly, and I’m now moving into backend and frontend development.</p>
+<p class="now">🌱 Currently building my frontend and backend technologies and skills.</p>
+</section>
+
+<section>
+<div class="lab">
+<h3>Try the idea behind my Text Scaling Model</h3>
+<label for="d">Diopter value: <b id="v">0.0</b></label>
+<input id="d" type="range" min="0" max="6" step="0.5" value="0">
+<p id="sample">Text should adapt to the reader, not the other way round.</p>
+<small>A simple illustration of the concept, not the trained model.</small>
+</div>
+</section>
+
+<section id="work">
+<h2>Things I’ve built</h2>
+<div class="projects">
+<article><h3>Crop production and MSP forecasting</h3><p>Forecasts crop production and Minimum Support Price from historical agricultural data. I compared ARIMA, LSTM and GRU using RMSE, MAE and R².</p><small>Python, Pandas, NumPy, ARIMA, LSTM, GRU</small></article>
+<article><h3>Cattle breed classifier</h3><p>A convolutional neural network that classifies cattle breeds from images, with preprocessing and augmentation to improve accuracy.</p><small>Python, PyTorch, OpenCV</small></article>
+<article><h3>Text Scaling Model</h3><p>Resizes on-screen text in real time from a user’s diopter value, to improve accessibility for visually impaired users.</p><small>Python, machine learning, HTML, CSS, JavaScript</small></article>
+<article><h3>Knee MRI abnormality detection</h3><p>A full-stack app: upload a knee MRI and get a deep learning model’s abnormality prediction through a REST API.</p><small>React, TypeScript, Node.js, FastAPI</small></article>
+</div>
+</section>
+
+<section>
+<h2>Draw the past, get a future</h2>
+<div class="lab">
+<p>Drag from left to right to draw a trend. A dashed line will guess what comes next.</p>
+<canvas id="pad" width="800" height="360" aria-label="Drawing pad for a trend line"></canvas>
+<p id="guess" role="status">Waiting for your data.</p>
+<small>A toy straight-line fit on the end of your drawing, not one of my forecasting models.</small>
+</div>
+</section>
+
+<section id="skills">
+<h2>My toolbox</h2>
+<div class="boxes"><div class="box"><h3>Languages</h3><div class="skills"><span>Python</span><span>SQL</span></div></div>
+<div class="box"><h3>Frontend</h3><div class="skills"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span><span>TypeScript</span></div></div>
+<div class="box"><h3>Backend</h3><div class="skills"><span>Flask</span><span>FastAPI</span><span>Node.js</span></div></div>
+<div class="box"><h3>Database</h3><div class="skills"><span>MySQL</span></div></div>
+<div class="box"><h3>Machine and deep learning</h3><div class="skills"><span>Scikit-Learn</span><span>PyTorch</span><span>OpenCV</span><span>Regression</span><span>Classification</span><span>ARIMA</span><span>CNN</span><span>LSTM</span><span>GRU</span></div></div>
+<div class="box"><h3>Data and visualisation</h3><div class="skills"><span>Pandas</span><span>NumPy</span><span>Matplotlib</span><span>Seaborn</span><span>EDA</span><span>Feature engineering</span><span>Statistical analysis</span><span>Dashboards</span><span>Excel</span></div></div>
+<div class="box"><h3>Tools</h3><div class="skills"><span>Git</span><span>GitHub</span><span>Jupyter</span><span>Google Colab</span><span>VS Code</span></div></div>
+</div>
+</section>
+
+<section>
+<h2>Where I’ve been</h2>
+<div class="row"><h3>Data Analysis Intern, Cognifyz Technologies</h3><p><b>Apr to May 2025, remote.</b> Cleaned 5,000+ records with Pandas, explored customer behaviour, restaurant trends and profitable products, and built Matplotlib dashboards.</p></div>
+<div class="row"><h3>Google Gemini Student Campus Ambassador</h3><p><b>Aug 2025 to Jan 2026.</b> Organised 5+ awareness sessions and tech events, and promoted developer learning on campus.</p></div>
+</section>
+
+<section>
+<h2>Shiny things</h2>
+<div class="wins">
+<div class="medal"><b>1st</b>IIIM Hackathon 4.0, 2026</div>
+<div class="medal"><b>2nd</b>IIIM Hackathon 3.0, 2025</div>
+<div class="medal"><b>3rd</b>IISU Cosmos Hackathon, 2026</div>
+</div>
+<p style="margin-top:36px;text-align:center">Also: Oracle Cloud Infrastructure 2025 Certified Foundations Associate, and the Deloitte Data Analytics Job Simulation (Forage, 2025).</p>
+</section>
+
+<footer id="hello">
+<h2>Let’s build something</h2>
+<form id="f">
+<label>Name<input name="name" autocomplete="name" required></label>
+<label>Email<input name="email" type="email" autocomplete="email" required></label>
+<label>Message<textarea name="message" rows="5" required></textarea></label>
+<input name="_honey" tabindex="-1" autocomplete="off" hidden>
+<button class="btn">Send message</button>
+<p id="st" role="status"></p>
+</form>
+<a class="btn" id="mail" href="mailto:urvashishekhawat4@gmail.com">Email me</a>
+<a class="btn" href="https://linkedin.com/in/urvashi-shekhawat-b95b15328">Connect on LinkedIn</a>
+<a class="btn" href="https://github.com/urvashishekhawat4">Visit my GitHub</a>
+</footer>
+
+<script>
+const c=document.getElementById('c'),x=c.getContext('2d'),still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const words=['URVASHI','DATA','AI ♥','HELLO'];let w=0,W,H,P=[],m={x:-999,y:-999};
+function build(){
+  W=c.width=c.offsetWidth;H=c.height=c.offsetHeight;
+  const o=document.createElement('canvas');o.width=W;o.height=H;
+  const g=o.getContext('2d'),s=Math.min(W/5.4,H/2.6);
+  g.font=s+"px 'Bagel Fat One',sans-serif";g.textAlign='center';
+  g.fillText(words[w],W/2,H*.48,W*.94);g.fillText('✿',W/2,H*.48+s);
+  const d=g.getImageData(0,0,W,H).data,gap=W<700?5:8;const old=P;P=[];
+  for(let y=0;y<H;y+=gap)for(let i=0;i<W;i+=gap)
+    if(d[(y*W+i)*4+3]>128)P.push({tx:i,ty:y,x:still?i:old[P.length]?.x??Math.random()*W,y:still?y:old[P.length]?.y??Math.random()*H,vx:0,vy:0,r:gap*.4,l:Math.random()<.12});
+  draw();
+}
+function draw(){
+  x.clearRect(0,0,W,H);
+  for(const p of P){
+    if(!still){
+      const dx=p.x-m.x,dy=p.y-m.y,q=Math.hypot(dx,dy)||1;
+      if(q<100){p.vx+=dx/q*4;p.vy+=dy/q*4}
+      p.vx=(p.vx+(p.tx-p.x)*.02)*.85;p.vy=(p.vy+(p.ty-p.y)*.02)*.85;
+      p.x+=p.vx;p.y+=p.vy;
+    }
+    x.fillStyle=p.l?'#e6ff5c':'#fff7fb';x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fill();
+  }
+}
+const hero=c.parentElement;
+hero.onpointermove=e=>{const r=c.getBoundingClientRect();m={x:e.clientX-r.left,y:e.clientY-r.top}};
+hero.onpointerleave=hero.onpointerup=hero.onpointercancel=()=>m={x:-999,y:-999};
+let lw=innerWidth;addEventListener('resize',()=>{if(innerWidth!==lw){lw=innerWidth;build()}});
+document.fonts.load("50px 'Bagel Fat One'").finally(()=>{build();if(!still)(function loop(){draw();requestAnimationFrame(loop)})()});
+
+d.oninput=()=>{v.textContent=(+d.value).toFixed(1);sample.style.fontSize=(1+d.value*.25)+'rem'};
+
+if(!still)document.querySelectorAll('article').forEach(a=>{
+  a.onpointermove=e=>{const r=a.getBoundingClientRect();a.style.transform=`perspective(800px) rotateY(${((e.clientX-r.left)/r.width-.5)*10}deg) rotateX(${(.5-(e.clientY-r.top)/r.height)*10}deg)`};
+  a.onpointerleave=()=>a.style.transform='';
+});
+
+if(matchMedia('(pointer:fine)').matches){mail.href='https://mail.google.com/mail/?view=cm&fs=1&to=urvashishekhawat4@gmail.com';mail.target='_blank';mail.rel='noopener'}
+f.onsubmit=async e=>{
+  e.preventDefault();
+  const b=f.querySelector('button');b.disabled=true;st.textContent='Sending…';
+  try{
+    const data=Object.fromEntries(new FormData(f));
+    data._subject='New message from your portfolio';
+    const r=await fetch('https://formsubmit.co/ajax/urvashishekhawat4@gmail.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data)});
+    const j=await r.json();
+    if(!r.ok||String(j.success)!=='true')throw 0;
+    st.textContent='Message sent. Thank you!';burst(innerWidth/2,innerHeight/2,40);f.reset();
+  }catch{st.textContent='Your message didn’t send. Please use the Email me button instead.'}
+  b.disabled=false;
+};
+
+morph.onclick=()=>{w=(w+1)%words.length;build()};
+
+function bit(px,py,dx,dy,size){
+  if(still)return;
+  const el=document.createElement('span');el.className='bit';el.setAttribute('aria-hidden','true');
+  el.textContent=['✿','✦','♥'][Math.random()*3|0];
+  el.style.cssText=`left:${px}px;top:${py}px;font-size:${size}px`;
+  document.body.append(el);
+  el.animate([{opacity:1},{transform:`translate(${dx}px,${dy}px) rotate(240deg)`,opacity:0}],900).onfinish=()=>el.remove();
+}
+function burst(px,py,n=20){for(let i=0;i<n;i++)bit(px,py,(Math.random()-.5)*320,(Math.random()-.5)*320,16+Math.random()*20)}
+let last=0;
+addEventListener('pointermove',e=>{if(e.pointerType==='mouse'&&e.timeStamp-last>70){last=e.timeStamp;bit(e.clientX,e.clientY,0,40,14)}});
+document.querySelectorAll('.medal').forEach(el=>el.onclick=e=>burst(e.clientX,e.clientY));
+
+const g2=pad.getContext('2d');let pts=[],down=false;
+const at=e=>{const r=pad.getBoundingClientRect();return[(e.clientX-r.left)*800/r.width,(e.clientY-r.top)*360/r.height]};
+function line(a,color,dash=[]){g2.strokeStyle=color;g2.lineWidth=6;g2.lineCap='round';g2.setLineDash(dash);g2.beginPath();a.forEach(p=>g2.lineTo(...p));g2.stroke()}
+pad.onpointerdown=e=>{down=true;pad.setPointerCapture(e.pointerId);pts=[at(e)];g2.clearRect(0,0,800,360);guess.textContent='Collecting data…'};
+pad.onpointermove=e=>{if(!down)return;const p=at(e);if(p[0]>pts.at(-1)[0]){pts.push(p);line(pts.slice(-2),'#ff2e93')}};
+pad.onpointerup=pad.onpointercancel=()=>{
+  if(!down)return;down=false;
+  const end=pts.at(-1),t=pts.filter(p=>p[0]>=end[0]-160),n=t.length;
+  if(n<3){guess.textContent='Draw a longer line, from left to right.';return}
+  const mx=t.reduce((a,p)=>a+p[0],0)/n,my=t.reduce((a,p)=>a+p[1],0)/n;
+  const k=t.reduce((a,p)=>a+(p[0]-mx)*(p[1]-my),0)/t.reduce((a,p)=>a+(p[0]-mx)**2,0);
+  const far=Math.min(800,end[0]+200);
+  line([end,[far,Math.max(5,Math.min(355,end[1]+k*(far-end[0])))]],'#e6ff5c',[14,14]);
+  guess.textContent=k<-.1?'Forecast: going up!':k>.1?'Forecast: heading down.':'Forecast: holding steady.';
+};
+</script>
+<button class="btn" id="chaos">Do not press</button>
+<script>
+{
+let rain,end;
+const calm=()=>{clearInterval(rain);clearTimeout(end);document.body.classList.remove('party');chaos.textContent='Do not press'};
+chaos.onclick=()=>{
+  if(document.body.classList.contains('party'))return calm();
+  document.body.classList.add('party');chaos.textContent='Stop the chaos';
+  w=(w+1)%words.length;build();
+  rain=setInterval(()=>bit(Math.random()*innerWidth,-20,(Math.random()-.5)*200,innerHeight*(.5+Math.random()*.6),18+Math.random()*24),60);
+  end=setTimeout(calm,8000);
+};
+}
+</script>
+</body>
+</html>
