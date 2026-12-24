@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Urvashi Shekhawat | Data and AI portfolio</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23c90f68'/%3E%3Ctext x='32' y='47' font-family='Arial' font-size='44' font-weight='900' text-anchor='middle' fill='%23e6ff5c'%3EU%3C/text%3E%3C/svg%3E">
 <meta name="description" content="Urvashi Shekhawat, Data Analytics and AI undergraduate in Jaipur.">
 <link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -98,10 +99,28 @@ small{font-size:.9rem}
 @keyframes hue{to{filter:hue-rotate(360deg)}}
 @media(prefers-reduced-motion:reduce){#chaos{display:none}}
 .now{display:inline-block;margin-top:20px;padding:10px 18px;background:var(--white);border:2px solid var(--plum);border-radius:16px;box-shadow:4px 4px 0 var(--pink);font-size:1rem;font-weight:700}
+nav{flex-wrap:wrap;align-items:center;gap:10px 20px}
+.cv{background:var(--lime);color:var(--plum);padding:6px 16px;border-radius:99px;text-decoration:none}
+.hint{margin-bottom:20px}
+.table{background:var(--plum);border-radius:28px;padding:24px;color:var(--white)}
+.fam{display:grid;grid-template-columns:150px 1fr;gap:16px;padding:14px 0;--c:#e6ff5c}
+.fam h3{color:var(--c);font-size:1.05rem}
+.f1{--c:#ff8cc6}.f2{--c:#8ff0ff}.f3{--c:#d3b4ff}.f4{--c:#ffc27a}.f5{--c:#9dffb0}
+.fam ul{list-style:none;display:flex;flex-wrap:wrap;gap:10px}
+.fam li{position:relative;width:104px;min-height:104px;padding:20px 6px 8px;border:2px solid var(--c);border-radius:12px;text-align:center;line-height:1.2;transition:transform .2s,background .2s,color .2s}
+.fam li:hover{background:var(--c);color:var(--plum);transform:translateY(-6px) rotate(-4deg)}
+.fam i{position:absolute;top:4px;left:7px;font-size:.65rem;font-style:normal}
+.fam b{display:block;font:2rem 'Bagel Fat One',cursive}
+.fam li span{display:block;font-size:.72rem;overflow-wrap:anywhere}
+.party .fam li{animation:jelly .6s ease-in-out infinite alternate}
+.certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px}
+.cert{background:var(--white);border:3px double var(--pink);outline:6px solid var(--white);border-radius:6px;padding:30px;text-align:center}
+.cert::before{content:"✿";display:block;font-size:2.4rem;color:var(--pink)}
+@media(max-width:600px){.table{padding:16px}.fam{grid-template-columns:1fr;gap:8px}.fam li{width:calc((100% - 20px)/3);min-height:96px}nav{font-size:.95rem;padding:14px 4vw}}
 </style>
 </head>
 <body>
-<nav><a href="#work">Projects</a><a href="#skills">Skills</a><a href="#hello">Contact</a></nav>
+<nav><a href="#work">Projects</a><a href="#skills">Skills</a><a href="#certs">Certificates</a><a href="#hello">Contact</a><a class="cv" href="Urvashi_Shekhawat_Resume.pdf" download>⬇ Resume (PDF)</a></nav>
 <header class="hero">
 <canvas id="c" aria-hidden="true"></canvas>
 <div>
@@ -150,12 +169,13 @@ small{font-size:.9rem}
 
 <section id="skills">
 <h2>My toolbox</h2>
-<div class="boxes"><div class="box"><h3>Frontend</h3><div class="skills"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span><span>TypeScript</span></div></div>
-<div class="box"><h3>Backend</h3><div class="skills"><span>Python</span><span>PHP</span><span>FastAPI</span><span>Node.js</span></div></div>
-<div class="box"><h3>Database</h3><div class="skills"><span>MySQL</span></div></div>
-<div class="box"><h3>Machine and deep learning</h3><div class="skills"><span>Scikit-Learn</span><span>PyTorch</span><span>OpenCV</span><span>Regression</span><span>Classification</span><span>ARIMA</span><span>CNN</span><span>LSTM</span><span>GRU</span></div></div>
-<div class="box"><h3>Data and visualisation</h3><div class="skills"><span>Pandas</span><span>NumPy</span><span>Matplotlib</span><span>Seaborn</span><span>EDA</span><span>Feature engineering</span><span>Statistical analysis</span><span>Dashboards</span><span>Excel</span></div></div>
-<div class="box"><h3>Tools</h3><div class="skills"><span>GitHub</span><span>Google Colab</span><span>VS Code</span><span>Vercel</span></div></div>
+<p class="hint">My periodic table of skills, one family per row.</p>
+<div class="table"><div class="fam f0"><h3>Frontend</h3><ul><li><i>1</i><b aria-hidden="true">Ht</b><span>HTML</span></li><li><i>2</i><b aria-hidden="true">Cs</b><span>CSS</span></li><li><i>3</i><b aria-hidden="true">Js</b><span>JavaScript</span></li><li><i>4</i><b aria-hidden="true">Re</b><span>React</span></li><li><i>5</i><b aria-hidden="true">Ts</b><span>TypeScript</span></li></ul></div>
+<div class="fam f1"><h3>Backend</h3><ul><li><i>6</i><b aria-hidden="true">Py</b><span>Python</span></li><li><i>7</i><b aria-hidden="true">Ph</b><span>PHP</span></li><li><i>8</i><b aria-hidden="true">Fa</b><span>FastAPI</span></li><li><i>9</i><b aria-hidden="true">No</b><span>Node.js</span></li></ul></div>
+<div class="fam f2"><h3>Database</h3><ul><li><i>10</i><b aria-hidden="true">My</b><span>MySQL</span></li></ul></div>
+<div class="fam f3"><h3>Machine and deep learning</h3><ul><li><i>11</i><b aria-hidden="true">Sk</b><span>Scikit-Learn</span></li><li><i>12</i><b aria-hidden="true">Pt</b><span>PyTorch</span></li><li><i>13</i><b aria-hidden="true">Cv</b><span>OpenCV</span></li><li><i>14</i><b aria-hidden="true">Rg</b><span>Regression</span></li><li><i>15</i><b aria-hidden="true">Cl</b><span>Classification</span></li><li><i>16</i><b aria-hidden="true">Ar</b><span>ARIMA</span></li><li><i>17</i><b aria-hidden="true">Cn</b><span>CNN</span></li><li><i>18</i><b aria-hidden="true">Ls</b><span>LSTM</span></li><li><i>19</i><b aria-hidden="true">Gr</b><span>GRU</span></li></ul></div>
+<div class="fam f4"><h3>Data and visualisation</h3><ul><li><i>20</i><b aria-hidden="true">Pd</b><span>Pandas</span></li><li><i>21</i><b aria-hidden="true">Np</b><span>NumPy</span></li><li><i>22</i><b aria-hidden="true">Mp</b><span>Matplotlib</span></li><li><i>23</i><b aria-hidden="true">Sb</b><span>Seaborn</span></li><li><i>24</i><b aria-hidden="true">Ed</b><span>EDA</span></li><li><i>25</i><b aria-hidden="true">Fe</b><span>Feature engineering</span></li><li><i>26</i><b aria-hidden="true">St</b><span>Statistical analysis</span></li><li><i>27</i><b aria-hidden="true">Db</b><span>Dashboards</span></li><li><i>28</i><b aria-hidden="true">Xl</b><span>Excel</span></li></ul></div>
+<div class="fam f5"><h3>Tools</h3><ul><li><i>29</i><b aria-hidden="true">Gh</b><span>GitHub</span></li><li><i>30</i><b aria-hidden="true">Gc</b><span>Google Colab</span></li><li><i>31</i><b aria-hidden="true">Vs</b><span>VS Code</span></li><li><i>32</i><b aria-hidden="true">Ve</b><span>Vercel</span></li></ul></div>
 </div>
 </section>
 
@@ -172,7 +192,14 @@ small{font-size:.9rem}
 <div class="medal"><b>2nd</b>IIIM Hackathon 3.0, 2025</div>
 <div class="medal"><b>3rd</b>IISU Cosmos Hackathon, 2026</div>
 </div>
-<p style="margin-top:36px;text-align:center">Also: Oracle Cloud Infrastructure 2025 Certified Foundations Associate, and the Deloitte Data Analytics Job Simulation (Forage, 2025).</p>
+</section>
+
+<section id="certs">
+<h2>Certificates</h2>
+<div class="certs">
+<div class="cert"><h3>Oracle Cloud Infrastructure 2025 Certified Foundations Associate</h3><p>Oracle, 2025</p></div>
+<div class="cert"><h3>Deloitte Data Analytics Job Simulation</h3><p>Forage, 2025</p></div>
+</div>
 </section>
 
 <footer id="hello">
