@@ -1,9 +1,8 @@
-# Portfolio
 # Urvashi Shekhawat: Portfolio
 
 My personal portfolio website. I'm a Data Analytics and AI undergraduate at IIS (Deemed to be University), Jaipur.
 
-**Live site:** [PASTE-YOUR-LINK-HERE](https://urvashishekhawat.vercel.app/)
+**Live site:** [My Portfolio](https://urvashishekhawat.vercel.app/)
 
 ## What's inside
 - An animated name made of dots that react to your pointer
